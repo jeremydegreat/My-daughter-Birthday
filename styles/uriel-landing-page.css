@@ -45,14 +45,15 @@ body {
   position: relative;
   z-index: 10;
   width: 100%;
-  max-width: 1400px; /* PC Width Limit */
+  height: 90vh;
+  max-width: 1400px;
   background: var(--glass-white);
   backdrop-filter: blur(10px);
   border-radius: 50px;
   border: 10px solid white;
   box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
   display: flex;
-  flex-direction: row; /* Desktop side-by-side */
+  flex-direction: row;
   overflow: hidden;
   animation: float 6s ease-in-out infinite;
 }
@@ -142,13 +143,13 @@ body {
 .photo-frame img {
   width: 100%;
   height: 100%;
-  object-fit: contain; 
+  object-fit: cover;
   display: block;    
 }
 .sparkle{
   position: fixed;
-  width: 8px;
-  height: 8px;
+  width: 16px;
+  height: 16px;
   background: var(--vibrant-pink);
   border-radius: 50%;
   pointer-events: none;
@@ -225,9 +226,13 @@ body {
 /* --- Responsive Adjustments --- */
 @media (max-width: 1024px) {
   .diary-container {
-    flex-direction: column;
-    border-radius: 30px;
-    margin-top: 50px;
+    flex-direction: column; /* Stack sections vertically */
+    height: auto;           /* Allow height to expand with content */
+    max-height: none;       /* Remove any height restrictions */
+    margin: 20px auto;      /* Add some spacing around the diary */
+    border-radius: 30px;    /* Slightly smaller corners for mobile */
+    border-width: 6px;      /* Thinner border for smaller screens */
+    width: 95%;             /* Give a little breathing room on the sides */
   }
 
   .diary-section {

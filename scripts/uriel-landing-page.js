@@ -89,10 +89,12 @@ async function initDiary() {
         musicBtn.onclick = () => {
             if (bgMusic.paused) {
                 bgMusic.play();
-                musicBtn.textContent = 'pause'; 
+                musicBtn.textContent = 'pause';
+                musicBtn.style.fontSize = '15px'; 
             } else {
                 bgMusic.pause();
                 musicBtn.textContent = '♪';
+                musicBtn.style.fontSize = '20px';
             }
         };
 
