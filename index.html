@@ -10,42 +10,48 @@
 </head>
 
 <body>
-  <div class="bg"></div>
+  <div class="bg-overlay"></div>
 
     <!-- love sparkles -->
     <div id="sparkles"></div>
 
     <!-- diary wrapper -->
-    <main class="diary">
+    <main class="diary-container">
         <!-- left sidebar -->
-        <section class="side left">
-            <h1>Happy 1st Birthday</h1>
-            <p class="sub">Dr. Uriel Ifechukwu Chinedu<br><span>(Kun’ju M)</span></p>
+        <section class="diary-section sesction-left">
+            <h1 class="title">Happy <span class="highlight">1st</span> Birthday</h1>
+            <div class="name-tag">
+                <p class="full-name">Dr. Uriel Ifechukwu Chinedu</p>
+                <p class="nickname">(Kun’ju M)</p>
+            </div>
         </section>
 
         <!-- centre slideshow -->
-        <section class="center">
-            <div id="slideshow" class="slideshow"></div>
+        <section class="diary-section section-center">
+            <div id="slideshow" class="photo-frame"></div>
         </section>
 
         <!-- right sidebar -->
-        <section class="side right">
-            <h2>Daddy’s Note</h2>
-            <p>
+        <section class="diary-section section-right">
+            <div class="note-card">
+                <h2 class="note-title">Daddy’s Note</h2>
+                <p class="note-text">
                 Kun’ju M, you arrived when the road was roughest and turned our tears into
                 laughter. Each smile of yours rewrites the meaning of grace and Hope. At one you already
                 shine like the star. This tiny diary is my promise: every
-                moment with you will be kept forever. Love, Dad ❤
-            </p>
+                moment with you will be kept forever.
+                </p>
+                <p class="signature">Love, Dad ❤</p>
+            </div>
         </section>
     </main>
 
     <!-- music -->
     <audio id="bgMusic" loop>
-        <source src="assets/music/faithful lord by Chisom.mp3" type="audio/mpeg">
+      <source src="assets/music/faithful lord by Chisom.mp3" type="audio/mpeg">
     </audio>
-    <button id="musicBtn" class="music-btn" aria-label="Toggle music">♪</button>
+    <button id="musicBtn" class="music-toggle" aria-label="Toggle music">♪</button>
 
-    <script src="scripts/uriel-landing-page.js" defer></script>
+    <script src="scripts/uriel-landing-page.js" type="module"></script>
 </body>
 </html>
