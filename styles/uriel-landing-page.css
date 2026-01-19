@@ -102,6 +102,9 @@ body {
 .photo-frame {
     position: relative;
     overflow: hidden;
+    height: 100%;
+    width: 100%;
+    min-height: 400px;
 }
 
 /* Individual slide wrapper */
@@ -142,7 +145,28 @@ body {
   object-fit: contain; 
   display: block;    
 }
+.sparkle{
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  background: var(--vibrant-pink);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 999;
+  animation: sparkleAnimation 1.2s ease-out forwards;
+  transform: translate(-50%, -50%);
+}
 
+@keyframes sparkleAnimation {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0);
+  }
+}
 /* Right Section Styles */
 .section-right {
   background-color: rgba(254, 249, 195, 0.3); /* Soft Yellow Tint */
@@ -219,5 +243,7 @@ body {
 
   .photo-frame {
     max-width: 350px;
+    height: 100%;
+    min-height: 400px;
   }
 }
