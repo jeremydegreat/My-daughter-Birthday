@@ -252,3 +252,17 @@ body {
     min-height: 400px;
   }
 }
+.section-center {
+  padding: 0;
+}
+
+.section-center .photo-frame {
+  max-width: none;
+  min-height: 0;
+}
+
+@media (max-width: 1024px) {
+  .section-center .photo-frame {
+    height: 400px;
+  }
+}
